@@ -281,7 +281,7 @@ signing on Mainnet. [^protocol-networks]
 
 # Reference implementation
 
-TBD. This is required before this ZIP can advance to Proposed status.
+TBD.
 
 
 # Open issues
